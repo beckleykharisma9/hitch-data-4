@@ -1,0 +1,20 @@
+{
+  "title": "S04E04 The Crooked Road",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E04 The Crooked Road.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E04 The Crooked Road.srt",
+      "cues": 391,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T16:09:59Z"
+}
