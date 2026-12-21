@@ -1,0 +1,20 @@
+{
+  "title": "S04E07 Man With A Problem",
+  "description": "",
+  "tags": [],
+  "sourceFile": "S04E07 Man With A Problem.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "S04E07 Man With A Problem.srt",
+      "cues": 368,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T16:17:44Z"
+}
